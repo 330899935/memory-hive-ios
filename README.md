@@ -57,7 +57,7 @@ These stay closed so that the security boundary is not something anyone can fork
 quietly weaken.
 
 **The rest is open.** The memory engine itself — the plain SQLite store and the lexical
-retrieval — is MIT-licensed and public: [`memory-hive-mcp`](https://github.com/330899935/memory-hive-mcp),
+retrieval — is MIT-licensed and public: [`apiary-memory`](https://github.com/330899935/apiary-memory),
 in `src/hive_mcp/store.py`.
 
 ## Where the product is documented
@@ -65,7 +65,7 @@ in `src/hive_mcp/store.py`.
 The MCP server, its engine, the six tools, `HIVE_MODE` and the honest limits are documented
 in **one** place, so there is only one thing to keep current:
 
-→ **[`memory-hive-mcp` README](https://github.com/330899935/memory-hive-mcp)** · [PyPI](https://pypi.org/project/memory-hive-mcp/)
+→ **[`apiary-memory` README](https://github.com/330899935/apiary-memory)** · [PyPI](https://pypi.org/project/apiary-memory/)
 
 ## License
 
