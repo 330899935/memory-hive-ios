@@ -52,14 +52,14 @@ Xcode 工程不在本仓库里，所以 `xcodebuild` 无法用这棵树产出可
 这些保持闭源，是为了让安全边界不至于被人 fork 之后悄悄改弱。
 
 **其余部分是开源的。** 记忆引擎本身 —— 纯 SQLite 存储与词法检索 —— 以 MIT 协议公开：
-[`memory-hive-mcp`](https://github.com/330899935/memory-hive-mcp) 的 `src/hive_mcp/store.py`。
+[`apiary-memory`](https://github.com/330899935/apiary-memory) 的 `src/hive_mcp/store.py`。
 
 ## 产品文档在哪
 
 MCP 服务端、它的引擎、六个工具、`HIVE_MODE` 以及各项限制，**只在一处**说明，
 这样只需要维护一份、不会各写各的：
 
-→ **[`memory-hive-mcp` README](https://github.com/330899935/memory-hive-mcp)** · [PyPI](https://pypi.org/project/memory-hive-mcp/)
+→ **[`apiary-memory` README](https://github.com/330899935/apiary-memory)** · [PyPI](https://pypi.org/project/apiary-memory/)
 
 ## 许可
 
